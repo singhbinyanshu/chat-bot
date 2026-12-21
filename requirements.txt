@@ -1,0 +1,7 @@
+streamlit
+numpy
+python-dotenv
+pypdf
+groq
+chromadb==1.5.9
+tokenizers==0.23.3
